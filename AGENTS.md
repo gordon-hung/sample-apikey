@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-apikey-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-apikey**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-apikey-sample`
-- Solution: `GHLearning.ApiKeySample.sln`
+- GitHub: `gordon-hung/sample-apikey`
+- Solution: `SampleApiKey.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleApiKey.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.ApiKeySample.Application/GHLearning.ApiKeySample.Application.csproj` (library/app)
-  - `src/GHLearning.ApiKeySample.Core/GHLearning.ApiKeySample.Core.csproj` (library/app)
-  - `src/GHLearning.ApiKeySample.Infrastructure/GHLearning.ApiKeySample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.ApiKeySample.SharedKernel/GHLearning.ApiKeySample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.ApiKeySample.WebApi/GHLearning.ApiKeySample.WebApi.csproj` (web)
-  - `tests/GHLearning.ApiKeySample.ApplicationTests/GHLearning.ApiKeySample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.ApiKeySample.InfrastructureTests/GHLearning.ApiKeySample.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.ApiKeySample.WebApiTests/GHLearning.ApiKeySample.WebApiTests.csproj` (tests)
+  - `src/SampleApiKey.Application/SampleApiKey.Application.csproj` (library/app)
+  - `src/SampleApiKey.Core/SampleApiKey.Core.csproj` (library/app)
+  - `src/SampleApiKey.Infrastructure/SampleApiKey.Infrastructure.csproj` (library/app)
+  - `src/SampleApiKey.SharedKernel/SampleApiKey.SharedKernel.csproj` (library/app)
+  - `src/SampleApiKey.WebApi/SampleApiKey.WebApi.csproj` (web)
+  - `tests/SampleApiKey.ApplicationTests/SampleApiKey.ApplicationTests.csproj` (tests)
+  - `tests/SampleApiKey.InfrastructureTests/SampleApiKey.InfrastructureTests.csproj` (tests)
+  - `tests/SampleApiKey.WebApiTests/SampleApiKey.WebApiTests.csproj` (tests)
 
 ## Build and test
 
