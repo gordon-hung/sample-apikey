@@ -165,4 +165,4 @@ app.UseHealthChecks("/healthz", new Microsoft.AspNetCore.Diagnostics.HealthCheck
 app.MapMetrics();
 app.UseHttpMetrics();
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
