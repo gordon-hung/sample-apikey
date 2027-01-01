@@ -1,6 +1,6 @@
 # sample-apikey
 
-[![.NET](https://github.com/gordon-hung/sample-apikey/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-apikey/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-apikey) [![codecov](https://codecov.io/gh/gordon-hung/sample-apikey/graph/badge.svg?token=UCJmfOS6nI)](https://codecov.io/gh/gordon-hung/sample-apikey) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-apikey&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-apikey)
+[![.NET](https://github.com/gordon-hung/sample-apikey/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-apikey/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-apikey) [![codecov](https://codecov.io/gh/gordon-hung/sample-apikey/graph/badge.svg?token=UCJmfOS6nI)](https://codecov.io/gh/gordon-hung/sample-apikey) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-apikey&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-apikey) [![OSV-Scanner](https://github.com/gordon-hung/sample-apikey/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-apikey/actions/workflows/osv-scanner.yml)
 
 [English](README.md) | **繁體中文**
 
